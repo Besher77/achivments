@@ -1,0 +1,206 @@
+{
+  "project_info": {
+    "project_number": "726368943078",
+    "project_id": "agri-ripen",
+    "storage_bucket": "agri-ripen.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:726368943078:android:44740900a2ce279c9d7427",
+        "android_client_info": {
+          "package_name": "com.example.agri_ripen"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "726368943078-9n25aue80l0ehaf6uu2ek21606lm9o35.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.agri_ripen",
+            "certificate_hash": "b2910dbbe7775c430f719860ae170ba2f530215b"
+          }
+        },
+        {
+          "client_id": "726368943078-jlsd0kdvm9vhbbeqdkbcpd3pukis0mt1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.agri_ripen",
+            "certificate_hash": "a827411a45fd590b1058fcdfd01389566e5e6a0d"
+          }
+        },
+        {
+          "client_id": "726368943078-lq19j6cbkomt635hl50s05nn35da5vui.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzjMyvQpVCD5pFLzUe8BFU9XFf5qNw7J0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "726368943078-lq19j6cbkomt635hl50s05nn35da5vui.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "726368943078-qmdp0q6enrgc1pd6v7g28ehkmjuq06pq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.queen"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:726368943078:android:8abee62fd6261d6f9d7427",
+        "android_client_info": {
+          "package_name": "com.example.beshr_souq"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "726368943078-lq19j6cbkomt635hl50s05nn35da5vui.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzjMyvQpVCD5pFLzUe8BFU9XFf5qNw7J0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "726368943078-lq19j6cbkomt635hl50s05nn35da5vui.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "726368943078-qmdp0q6enrgc1pd6v7g28ehkmjuq06pq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.queen"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:726368943078:android:9e30da9ac7da829f9d7427",
+        "android_client_info": {
+          "package_name": "com.example.flu"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "726368943078-lq19j6cbkomt635hl50s05nn35da5vui.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzjMyvQpVCD5pFLzUe8BFU9XFf5qNw7J0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "726368943078-lq19j6cbkomt635hl50s05nn35da5vui.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "726368943078-qmdp0q6enrgc1pd6v7g28ehkmjuq06pq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.queen"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:726368943078:android:e99af3380f1aecc79d7427",
+        "android_client_info": {
+          "package_name": "com.example.high_school"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "726368943078-lq19j6cbkomt635hl50s05nn35da5vui.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzjMyvQpVCD5pFLzUe8BFU9XFf5qNw7J0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "726368943078-lq19j6cbkomt635hl50s05nn35da5vui.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "726368943078-qmdp0q6enrgc1pd6v7g28ehkmjuq06pq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.queen"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:726368943078:android:5f7eaf681e48d8379d7427",
+        "android_client_info": {
+          "package_name": "com.example.queen"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "726368943078-lq19j6cbkomt635hl50s05nn35da5vui.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzjMyvQpVCD5pFLzUe8BFU9XFf5qNw7J0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "726368943078-lq19j6cbkomt635hl50s05nn35da5vui.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "726368943078-qmdp0q6enrgc1pd6v7g28ehkmjuq06pq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.queen"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
